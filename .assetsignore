@@ -1,0 +1,10 @@
+.git
+.claude
+.wrangler
+.vercel
+.playwright-mcp
+node_modules
+wrangler.jsonc
+vercel.json
+.gitignore
+.assetsignore
